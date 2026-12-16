@@ -45,7 +45,7 @@ We value all your suggestions and feedback. Thank you for helping us make Meilis
 
 ## 🥰 Community & Support
 
-Join our developers community on [Meilisearch Discord](https://discord.gg/meilisearch) to get support from our team and the community. We're also happy to see you share your projects or talk about random stuff with other community members 😁
+Join our developers community on [Meilisearch Discord](https://discord.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=organization) to get support from our team and the community. We're also happy to see you share your projects or talk about random stuff with other community members 😁
 
 ## 🖥 Examples
 
@@ -64,7 +64,7 @@ See the list of all our example apps in our [demos repository](https://github.co
 
 - For feature requests, please visit our [product repository](https://github.com/meilisearch/product/discussions)
 - Found a bug? Open an issue in the corresponding repository, e.g., [meilisearch/Meilisearch](https://github.com/meilisearch/Meilisearch/issues), [meilisearch/documentation](https://github.com/meilisearch/documentation/issues), and so forth.
-- Want to be part of our Discord community? [Join us!](https://discord.gg/meilisearch)
+- Want to be part of our Discord community? [Join us!](https://discord.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=organization)
 
 
 ## 🛡️ Security
